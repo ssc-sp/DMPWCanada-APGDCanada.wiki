@@ -1,6 +1,6 @@
 # Tool for Data Management Plan: Instructions for proof of concept sprint #1 participants
 
-Also available here: https://docs.google.com/document/d/1pHhreVS0K4myUqLloEeARrV7tZd29Vqg6yJDXkFlLRk/edit
+Also available here: https://docs.google.com/document/d/1pHhreVS0K4myUqLloEeARrV7tZd29Vqg6yJDXkFlLRk/edit?usp=sharing
 
 Using Data Stewardship Wizard
 
