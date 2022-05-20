@@ -1,5 +1,8 @@
 Welcome to the DMPWCanada-APGDCanada wiki!
 
-Data Solutions for Science, Shared Services Canada in collaboration with the Science Data Management working group and specifically its Data Management Plan sub-working group are exploring tools for Data Management Plans.
+Data Solutions for Science, Science program, Shared Services Canada in collaboration with the Science Data Management working group and specifically its Data Management Plan sub-working group are exploring tools for Data Management Plans.
 
-Instructions for first sprint: https://docs.google.com/document/d/1pHhreVS0K4myUqLloEeARrV7tZd29Vqg6yJDXkFlLRk/edit?usp=sharing
+Proof of concept steps:
+1. Evaluate DS-Wizard as a basic user (answer questionnaire)
+2. Evaluate DMProamap as a basic user (answer questionnaire)
+3. Evaluate both solutions for the creation and editing of a questionnaire (aka template or knowledge model)
