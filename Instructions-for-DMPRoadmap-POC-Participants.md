@@ -44,9 +44,9 @@ Notes on proof of concept status
 ![welcome screen for dmproadmap](images/dmproadmap_create_plan_screen.png)
 6. Fill out the following information on the create a new plan screen:
     1. The research project's name under "What research project are you planning?". You should also check "mock project for testing, practice, or educational purposes" if your objective is to test the tool.
-    2. The primary research organization, if desired. Otherwise, check the "No research organisation associated with this plan or my research organisation is not listed" option. **NOTE:** To use the GC maDMP template, you must select "Shared Services Canada" for now. Once this template is finalized, it can be added to other GC departments.
+    2. The primary research organization, if desired. Otherwise, check the "No research organisation associated with this plan or my research organisation is not listed" option.
     3. The primary funding organization, if desired. Otherwise, check the "No funder associated with this plan or my funder is not listed"
-    4. Click "Create plan" when finished. You'l arrive at the following page:
+    4. Click "Create plan" when finished. By default, it uses the GC maDMP template. You'll arrive at the following page:
 ![dmp form](images/dmproadmap_plan_main_screen.png)
 7. Fill out this form if desired. Select the tabs above in any order.
     * **Contributors** allows you to add other users that will contribute to your plan.
