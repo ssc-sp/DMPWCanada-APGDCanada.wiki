@@ -5,7 +5,7 @@ Welcome to the DMPWCanada-APGDCanada wiki!
 Proof of concept steps:
 1. [Evaluate DS-Wizard as a basic user (answer questionnaire)](https://github.com/ssc-sp/DMPWCanada-APGDCanada/wiki/1.-Instructions-for-DS-wizard-proof-of-concept)
 2. [Evaluate DMProamap as a basic user (answer questionnaire)](https://github.com/ssc-sp/DMPWCanada-APGDCanada/wiki/2.-Instructions-for-DMPRoadmap-POC-Participants)
-3. [Evaluate both solutions for the creation and editing of a questionnaire (aka template or knowledge model)]([3.%20Create%20or%20edit%20a%20questionnaire.md](https://github.com/ssc-sp/DMPWCanada-APGDCanada/wiki/3.-Create-or-edit-a-questionnaire))
+3. [Evaluate both solutions for the creation and editing of a questionnaire (aka template or knowledge model)](https://github.com/ssc-sp/DMPWCanada-APGDCanada/wiki/3.-Create-or-edit-a-questionnaire)
 
 
 
